@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationevanston.com/sitemap.xml
